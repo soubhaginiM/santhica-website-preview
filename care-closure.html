@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en"><head><script>/* Open each page at its top. Links are never intercepted, so a click navigates immediately; this only moves the view, instantly, as the new page parses. scrollIntoView is included because it is the only scroll that reaches the outer document when the site is viewed inside a frame. */(function(){if(location.hash&&location.hash!=='#')return;if(/[?&]product=/.test(location.search))return;if('scrollRestoration' in history)history.scrollRestoration='manual';var F;try{F=window.top!==window.self}catch(e){F=true}var M=false;['wheel','touchmove','keydown'].forEach(function(t){addEventListener(t,function(){M=true},{passive:true})});function g(){window.scrollTo({top:0,left:0,behavior:'instant'});if(F&&document.documentElement)document.documentElement.scrollIntoView({block:'start',behavior:'instant'})}g();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){if(!M)g()})})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#ffffff"><title>Care Closure | Santhica</title><meta name="description" content="Mindy is Santhica’s care closure agent on WhatsApp. It books tests, scans and visits, explains results, and brings in a doctor for critical cases."><link rel="icon" href="assets/img/favicon.png"><link rel="stylesheet" href="assets/css/site.css"><link rel="stylesheet" href="assets/css/landing.css"><link rel="stylesheet" href="assets/css/components.css?v=1"><link rel="stylesheet" href="assets/css/care-closure.css"><script src="assets/js/navigation.js" defer></script></head><body class="inner-page"><svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="i-arrow" viewBox="0 0 24 24">
+<path d="M4 12h15m-6-6 6 6-6 6"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24">
+<path d="m7 10 5 5 5-5"/></symbol><symbol id="i-spark" viewBox="0 0 24 24">
+<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/></symbol><symbol id="i-doc" viewBox="0 0 24 24">
+<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/>
+<path d="M14 3v6h6M8 13h8m-8 4h5"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/>
+<path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></symbol><symbol id="i-record" viewBox="0 0 24 24">
+<path d="M20 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3M8 7h5M2 12h5l2-3 4 7 2-4h7"/></symbol><symbol id="i-check" viewBox="0 0 24 24">
+<path d="m5 12 4 4L19 6"/></symbol><symbol id="i-shield" viewBox="0 0 24 24">
+<path d="m12 3 8 3v6c0 4-4 7-8 9-4-2-8-5-8-9V6l8-3Z"/>
+<path d="m8 12 3 3 5-6"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24">
+<path d="M3 8a15 15 0 0 1 18 0M6 12a10 10 0 0 1 12 0m-9 4a5 5 0 0 1 6 0m-3 4h.01"/></symbol><symbol id="i-clinic" viewBox="0 0 24 24">
+<path d="M4 21V7l8-4 8 4v14H4Zm5 0v-6h6v6M9 9h6m-3-3v6"/></symbol><symbol id="i-hospital" viewBox="0 0 24 24">
+<path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-2-2v4m-2 4h4m-4 4h4"/></symbol><symbol id="i-lab" viewBox="0 0 24 24">
+<path d="M9 3h6m-5 0v6L4 19a1.5 1.5 0 0 0 1 2h14a1.5 1.5 0 0 0 1-2L14 9V3M7 15h10"/></symbol><symbol id="i-pill" viewBox="0 0 24 24">
+<path d="m9 4-5 5a7 7 0 0 0 10 10l5-5A7 7 0 0 0 9 4Zm-3 3 11 11"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/>
+<path d="M12 7v5l3 2"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/>
+<path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 4v3"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/>
+<path d="M10 5h4m-3 14h2"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/>
+<path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol><symbol id="i-play" viewBox="0 0 24 24">
+<path d="m9 5 11 7-11 7V5Z"/></symbol><symbol id="i-plus" viewBox="0 0 24 24">
+<path d="M12 5v14M5 12h14"/></symbol><symbol id="i-android" viewBox="0 0 24 24"><path d="M5 9a7 7 0 0 1 14 0v8H5V9Zm0 0h14M8 3 6 1m10 2 2-2M8 17v4m8-4v4M2 10v6m20-6v6M8 6h.01M16 6h.01"/></symbol><symbol id="i-apple" viewBox="0 0 24 24"><path d="M16 2c0 3-2 4-4 4 0-2 1-4 4-4Zm-4 6c-3-3-8-1-8 4 0 4 3 9 5 9 1 0 2-1 3-1s2 1 3 1c2 0 4-3 5-5-3-1-4-5-1-7-2-3-5-2-7-1Z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol></defs></svg><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-inner"><a class="brand" href="index.html" aria-label="Santhica home"><img src="assets/img/santhica-mark.png" width="38" height="38" alt=""><span>santhica<span class="brand-dot">.</span></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button><nav id="main-nav" class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><div class="nav-dropdown"><button class="dropdown-toggle" aria-expanded="false" aria-controls="product-menu">Platform <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="dropdown-menu" id="product-menu" hidden><a href="platform.html"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg><span>Healthcare AI OS overview<small>How the layers work together</small></span></a><a href="voice-scribe.html"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span>Santhica Voice Scribe<small>English · Hindi · Bengali</small></span></a><a href="agents.html"><svg class="icon" aria-hidden="true"><use href="#i-record"/></svg><span>Santhica Agents<small>Context, documentation and follow-up</small></span></a><a href="care-closure.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Care Closure<small>Mindy books, reminds and follows up</small></span></a><a href="clinical-workflows.html"><svg class="icon" aria-hidden="true"><use href="#i-hospital"/></svg><span>Clinical workflows<small>Outpatient and inpatient care</small></span></a><a href="strategy.html"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg><span>Strategy<small>Our approach · coming soon</small></span></a></div></div><div class="nav-dropdown"><button class="dropdown-toggle" aria-expanded="false" aria-controls="company-menu">Company <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="dropdown-menu" id="company-menu" hidden><a href="about.html"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span>About Santhica<small>The people and purpose behind the platform</small></span></a><a href="careers.html"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg><span>Careers<small>Build connected care with us</small></span></a><a href="contact.html"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Contact<small>Talk through your hospital workflow</small></span></a></div></div><a href="blogs.html">Blogs</a><a class="button button-small nav-cta" href="contact.html">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></nav></div></header><main id="main">
+
+<section class="container page-intro cc-hero">
+<div class="cc-hero-copy">
+<span class="eyebrow">CARE CLOSURE AGENT</span>
+<h1>Mindy gets the <span>follow-up done.</span></h1>
+<p>Mindy is our care closure agent on WhatsApp. It books the lab test, the scan and the doctor’s visit. It reads the result and tells the patient what it means.</p>
+<p>When something is critical, a doctor steps in.</p>
+<div class="cc-actions"><a class="button" href="contact.html">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="text-link" href="#actions">See what Mindy does <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+</div>
+<figure class="cc-figure cc-stage cc-hero-stage">
+<div class="cc-pair">
+<div class="sn-device cc-phone" role="img" aria-label="Example WhatsApp chat. Mindy tells Leela that the doctor asked for a thyroid blood test and offers to book it at the hospital lab. Leela asks for Saturday morning. Mindy books Saturday at 9 am and says it will remind her on Friday.">
+<div class="cc-chat">
+<div class="cc-chat-top"><span class="cc-avatar">M</span><span><b>Mindy</b><small>For your hospital</small></span></div>
+<div class="cc-chat-body">
+<p class="cc-in">Hello Leela. Your doctor asked for a thyroid blood test. Shall I book it at the hospital lab?</p>
+<p class="cc-out">Yes, Saturday morning</p>
+<p class="cc-in cc-booked"><b>Lab test booked</b>Saturday, 9:00 am, hospital lab</p>
+<p class="cc-in">I will remind you on Friday evening.</p>
+</div>
+<div class="cc-chat-bar"><span>Message</span></div>
+</div>
+</div>
+<div class="cc-window" role="img" aria-label="Example hospital screen. Done by Mindy for Leela: read the doctor’s order, asked the patient, booked the lab test for Saturday 9 am, set a reminder for Friday. Next: read the result and explain it.">
+<div class="cc-window-top"><b>Done by Mindy</b><span class="sn-pill ok">Lab booked</span></div>
+<div class="cc-window-body">
+<div class="cc-person"><span class="sn-av">LT</span><span><b>Leela T.</b><small>Thyroid blood test</small></span></div>
+<ul class="cc-track">
+<li class="is-done"><b>Read the doctor’s order</b><small>Done</small></li>
+<li class="is-done"><b>Asked the patient</b><small>Done</small></li>
+<li class="is-done"><b>Booked the lab test</b><small>Sat 9:00 am</small></li>
+<li class="is-done"><b>Set a reminder</b><small>Friday</small></li>
+<li><b>Read and explain the result</b><small>Next</small></li>
+</ul>
+</div>
+</div>
+</div>
+<figcaption>Example screens. Leela T. is a made-up patient.</figcaption>
+</figure>
+</section>
+
+<section class="cc-band" id="actions">
+<div class="container">
+<div class="cc-heading"><span class="eyebrow">WHAT MINDY DOES</span><h2>Six jobs Mindy takes off your team.</h2><p>Patients are busy and so are hospitals. Mindy does the work in the same chat where the patient asks. The screens are drawings with made-up patients.</p></div>
+<ol class="cc-steps">
+<li class="product-card">
+<div class="product-copy"><span class="eyebrow">RESULTS</span><h3>Reads the result and explains it</h3><p>The patient sends a photo, or the result arrives from the hospital’s lab. Mindy says what it means in plain words.</p></div>
+<figure class="cc-figure cc-stage">
+<div class="sn-device cc-phone" role="img" aria-label="Example WhatsApp chat. Leela sends a photo of a lab report and asks what it means. Mindy says her TSH is 6.2, a little above the lab’s range of 0.4 to 4.0, that this can mean the thyroid is working slowly, that it is not an emergency, and that a doctor should see her about it.">
+<div class="cc-chat">
+<div class="cc-chat-top"><span class="cc-avatar">M</span><span><b>Mindy</b><small>For your hospital</small></span></div>
+<div class="cc-chat-body">
+<div class="cc-out cc-photo"><span class="cc-paper"><b>LAB REPORT</b><i></i><i></i><i></i></span><span>What does this mean?</span></div>
+<p class="cc-in">Your TSH is 6.2. The lab’s range is 0.4 to 4.0, so it is a little high. This can mean your thyroid is working slowly.</p>
+<p class="cc-in">It is not an emergency, but a doctor should see you about it. Shall I book a visit?</p>
+</div>
+<div class="cc-chat-bar"><span>Message</span></div>
+</div>
+</div>
+<figcaption>Example screen. Made-up patient.</figcaption>
+</figure>
+</li>
+<li class="product-card">
+<div class="product-copy"><span class="eyebrow">VISITS</span><h3>Books the doctor’s visit</h3><p>Mindy offers free times from the doctor’s calendar and books the one the patient picks.</p></div>
+<figure class="cc-figure cc-stage">
+<div class="sn-device cc-phone" role="img" aria-label="Example WhatsApp chat. Mindy offers Leela Tuesday 10:30 am or Wednesday 5 pm. She picks Tuesday. Mindy books it and says the doctor will have her report.">
+<div class="cc-chat">
+<div class="cc-chat-top"><span class="cc-avatar">M</span><span><b>Mindy</b><small>For your hospital</small></span></div>
+<div class="cc-chat-body">
+<p class="cc-in">These times are free with your doctor:</p>
+<span class="cc-reply">Tuesday, 10:30 am</span><span class="cc-reply">Wednesday, 5:00 pm</span>
+<p class="cc-out">Tuesday, 10:30 am</p>
+<p class="cc-in cc-booked"><b>Visit booked</b>Tuesday, 10:30 am</p>
+<p class="cc-in">Your doctor will have the report before you come.</p>
+</div>
+<div class="cc-chat-bar"><span>Message</span></div>
+</div>
+</div>
+<figcaption>Example screen. Made-up patient.</figcaption>
+</figure>
+</li>
+<li class="product-card">
+<div class="product-copy"><span class="eyebrow">SCANS</span><h3>Arranges the scan or X-ray</h3><p>Ultrasound, X-ray or MRI: Mindy finds a time and books it. An advised admission or dialysis is followed up the same way.</p></div>
+<figure class="cc-figure cc-stage">
+<div class="sn-device cc-phone" role="img" aria-label="Example WhatsApp chat. Mindy tells Bikash that the doctor asked for a kidney ultrasound and offers Thursday or Friday at 8 am. He picks Thursday and Mindy books it.">
+<div class="cc-chat">
+<div class="cc-chat-top"><span class="cc-avatar">M</span><span><b>Mindy</b><small>For your hospital</small></span></div>
+<div class="cc-chat-body">
+<p class="cc-in">Hello Bikash. Your doctor asked for a kidney ultrasound. Which day suits you?</p>
+<span class="cc-reply">Thursday, 8:00 am</span><span class="cc-reply">Friday, 8:00 am</span>
+<p class="cc-out">Thursday, 8:00 am</p>
+<p class="cc-in cc-booked"><b>Ultrasound booked</b>Thursday, 8:00 am, radiology</p>
+</div>
+<div class="cc-chat-bar"><span>Message</span></div>
+</div>
+</div>
+<figcaption>Example screen. Made-up patient.</figcaption>
+</figure>
+</li>
+<li class="product-card">
+<div class="product-copy"><span class="eyebrow">QUESTIONS</span><h3>Answers medical questions</h3><p>The answer comes from the patient’s own record, so it fits the patient. Then Mindy does the next thing that is needed.</p></div>
+<figure class="cc-figure cc-stage">
+<div class="sn-device cc-phone" role="img" aria-label="Example WhatsApp chat. Tashi asks what HbA1c shows. Mindy explains that it shows average blood sugar over about three months, that his last one was 7.1 on 4 September, and that a new one is due. He says yes and Mindy books it.">
+<div class="cc-chat">
+<div class="cc-chat-top"><span class="cc-avatar">M</span><span><b>Mindy</b><small>For your hospital</small></span></div>
+<div class="cc-chat-body">
+<p class="cc-out">What does HbA1c show?</p>
+<p class="cc-in">Your average blood sugar over about the last 3 months. Yours was 7.1 on 4 September. Your doctor asked for a new one this month. Shall I book it?</p>
+<p class="cc-out">Yes</p>
+<p class="cc-in cc-booked"><b>Lab test booked</b>Monday, 8:30 am, hospital lab</p>
+</div>
+<div class="cc-chat-bar"><span>Message</span></div>
+</div>
+</div>
+<figcaption>Example screen. Made-up patient.</figcaption>
+</figure>
+</li>
+<li class="product-card">
+<div class="product-copy"><span class="eyebrow">CRITICAL CASES</span><h3>Brings in a doctor</h3><p>When a result is critical, Mindy tells the patient to get care now and alerts the doctor at once.</p></div>
+<figure class="cc-figure cc-stage">
+<div class="cc-window" role="img" aria-label="Example hospital screen. Farhan K. has a potassium of 6.8. The lab’s range is 3.5 to 5.1, so it is marked critical. Mindy read the result, told the patient to get care now and alerted the doctor. A button says Call the patient.">
+<div class="cc-window-top"><b>Doctor needed now</b><span class="sn-pill crit">Critical</span></div>
+<div class="cc-window-body">
+<div class="cc-person"><span class="sn-av">FK</span><span><b>Farhan K.</b><small>Kidney blood test</small></span></div>
+<dl class="cc-fields"><div><dt>Potassium</dt><dd>6.8 (lab range 3.5 to 5.1)</dd></div></dl>
+<ul class="cc-track">
+<li class="is-done"><b>Read the result</b><small>10:41 am</small></li>
+<li class="is-done"><b>Told the patient to get care now</b><small>10:41 am</small></li>
+<li class="is-done"><b>Alerted the doctor</b><small>10:41 am</small></li>
+</ul>
+<span class="cc-fake-button cc-fake-urgent">Call the patient</span>
+</div>
+</div>
+<figcaption>Example screen. Made-up patient.</figcaption>
+</figure>
+</li>
+<li class="product-card">
+<div class="product-copy"><span class="eyebrow">MONTHS LATER</span><h3>Comes back when it is time</h3><p>Mindy remembers what is due after six months or a year, writes to the patient and books it.</p></div>
+<figure class="cc-figure cc-stage">
+<div class="sn-device cc-phone" role="img" aria-label="Example WhatsApp chat, six months later. Mindy tells Deepa that her cholesterol test is due again and offers Saturday at 8 am. She says yes and Mindy books it.">
+<div class="cc-chat">
+<div class="cc-chat-top"><span class="cc-avatar">M</span><span><b>Mindy</b><small>For your hospital</small></span></div>
+<div class="cc-chat-body">
+<span class="cc-day">6 months later</span>
+<p class="cc-in">Hello Deepa. Your doctor wanted your cholesterol checked again after six months. Is Saturday at 8:00 am good for you?</p>
+<p class="cc-out">Yes, book it</p>
+<p class="cc-in cc-booked"><b>Lab test booked</b>Saturday, 8:00 am, hospital lab</p>
+</div>
+<div class="cc-chat-bar"><span>Message</span></div>
+</div>
+</div>
+<figcaption>Example screen. Made-up patient.</figcaption>
+</figure>
+</li>
+</ol>
+</div>
+</section>
+
+<section class="container cc-section" id="record">
+<div class="cc-heading"><span class="eyebrow">THE PATIENT’S RECORD</span><h2>Mindy reads the record before it acts.</h2><p>A message without context is just another reminder. Mindy starts from what the hospital already knows about the patient.</p></div>
+<div class="safety-grid cc-know">
+<article class="safety-card"><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>The hospital’s own system</h3><p>Registration, visits, medicines, lab and radiology results.</p></article>
+<article class="safety-card"><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>What the doctor asked for</h3><p>The next test, scan, visit or admission. Mindy follows it until it is done.</p></article>
+<article class="safety-card"><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Reports from other labs</h3><p>The patient sends a photo. Mindy reads the values and adds them to the record, if the name on the report matches.</p></article>
+</div>
+</section>
+
+<section class="container cc-section cc-ruled" id="log">
+<div class="cc-heading"><span class="eyebrow">FOR THE HOSPITAL TEAM</span><h2>Your team sees what got done.</h2><p>Every action is on one list. Only the lines that need a doctor ask for one.</p></div>
+<figure class="cc-figure">
+<div class="cc-window cc-worklist">
+<div class="cc-window-top"><b>Mindy’s work this morning</b><span class="cc-example">Example · made-up patients</span></div>
+<div class="cc-row cc-row-head" aria-hidden="true"><span>Time</span><span>Patient</span><span>What Mindy did</span><span>Status</span><span>Next</span></div>
+<ul>
+<li class="cc-row"><time>9:02 am</time><b>Leela T.</b><span>Booked the thyroid blood test for Saturday, 9:00 am</span><span><span class="sn-pill ok">Done</span></span><span><span class="cc-cell-label">Next: </span>Reminder on Friday</span></li>
+<li class="cc-row"><time>9:10 am</time><b>Tashi D.</b><span>Answered a question about HbA1c and booked the test</span><span><span class="sn-pill ok">Done</span></span><span><span class="cc-cell-label">Next: </span>Test on Monday</span></li>
+<li class="cc-row"><time>9:31 am</time><b>Bikash R.</b><span>Booked the kidney ultrasound for Thursday, 8:00 am</span><span><span class="sn-pill ok">Done</span></span><span><span class="cc-cell-label">Next: </span>Scan on Thursday</span></li>
+<li class="cc-row is-urgent"><time>10:41 am</time><b>Farhan K.</b><span>Read a potassium of 6.8, told the patient to get care now, alerted the doctor</span><span><span class="sn-pill crit">Critical</span></span><span><span class="cc-cell-label">Next: </span>Doctor calls now</span></li>
+<li class="cc-row"><time>11:15 am</time><b>Deepa M.</b><span>Booked the six-month cholesterol test for Saturday, 8:00 am</span><span><span class="sn-pill ok">Done</span></span><span><span class="cc-cell-label">Next: </span>Test on Saturday</span></li>
+<li class="cc-row"><time>11:20 am</time><b>Rohan S.</b><span>Explained a normal blood count result</span><span><span class="sn-pill ok">Closed</span></span><span><span class="cc-cell-label">Next: </span>Nothing left to do</span></li>
+</ul>
+</div>
+<figcaption>Example screen. All six patients are made up.</figcaption>
+</figure>
+</section>
+
+<section class="container cc-section cc-ruled" id="languages">
+<div class="cc-heading"><span class="eyebrow">LANGUAGES</span><h2>In the patient’s own language.</h2><p>Patients can write in Hindi, Nepali, Malayalam or English. Mindy answers, and books, in the same language.</p></div>
+<div class="cc-languages">
+<figure class="cc-figure">
+<h3>Hindi <span lang="hi">हिन्दी</span></h3>
+<div class="cc-chat-body" lang="hi">
+<p class="cc-out">मैं मंगलवार को आ सकती हूँ।</p>
+<p class="cc-in">ठीक है, दीपा जी। मंगलवार सुबह 10:30 बजे का समय बुक हो गया है।</p>
+</div>
+<figcaption><b>In English:</b> “I can come on Tuesday.” “Okay, Deepa ji. Tuesday, 10:30 am is booked.”</figcaption>
+</figure>
+<figure class="cc-figure">
+<h3>Nepali <span lang="ne">नेपाली</span></h3>
+<div class="cc-chat-body" lang="ne">
+<p class="cc-out">म मंगलबार आउन सक्छु।</p>
+<p class="cc-in">हुन्छ, ताशी जी। मंगलबार बिहान १०:३० बजेको समय बुक भयो।</p>
+</div>
+<figcaption><b>In English:</b> “I can come on Tuesday.” “Okay, Tashi ji. Tuesday, 10:30 am is booked.”</figcaption>
+</figure>
+<figure class="cc-figure">
+<h3>English</h3>
+<div class="cc-chat-body">
+<p class="cc-out">I can come on Tuesday.</p>
+<p class="cc-in">Okay, Rohan. Tuesday, 10:30 am is booked.</p>
+</div>
+<figcaption>Example chats. Deepa, Tashi and Rohan are made-up patients.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="container cc-section cc-emergency" id="emergency">
+<div>
+<span class="eyebrow">IN AN EMERGENCY</span><h2>Safety message first. <span>Then a person.</span></h2>
+<ol class="numbered-list">
+<li><b>01</b><div><h3>The patient is told to get help</h3><p>If a message sounds like an emergency, Mindy sends a safety message before anything else: call 112 or go to the nearest emergency department. The words are fixed in advance. AI does not write them.</p></div></li>
+<li><b>02</b><div><h3>The care team gets an urgent item</h3><p>It shows who wrote and what they wrote, so a person can call the patient.</p></div></li>
+</ol>
+<p class="cc-warning"><strong>Mindy is not an emergency service.</strong> No computer check catches every emergency. Patients should call 112 and not wait for a reply on WhatsApp.</p>
+</div>
+<figure class="cc-figure cc-stage">
+<div class="cc-pair">
+<div class="sn-device cc-phone" role="img" aria-label="Example WhatsApp chat. Farhan writes: I have had strong chest pain since morning. Mindy replies with the safety message: This may be an emergency. Please call 112 now, or go to the nearest emergency department. Your care team has been told.">
+<div class="cc-chat">
+<div class="cc-chat-top"><span class="cc-avatar">M</span><span><b>Mindy</b><small>For your hospital</small></span></div>
+<div class="cc-chat-body">
+<p class="cc-out">I have had strong chest pain since morning</p>
+<p class="cc-in cc-safety"><b>Safety message</b>This may be an emergency. Please call 112 now, or go to the nearest emergency department. Your care team has been told.</p>
+</div>
+<div class="cc-chat-bar"><span>Message</span></div>
+</div>
+</div>
+<div class="sn-alert cc-alert" role="img" aria-label="Example hospital alert. Urgent. Farhan K. wrote: strong chest pain since morning. Safety message sent. Next step: call the patient now.">
+<span class="sn-pill crit">Urgent</span>
+<b>Farhan K.</b>
+<p>“I have had strong chest pain since morning”</p>
+<small>Safety message sent</small>
+<span class="cc-fake-button cc-fake-urgent">Call the patient now</span>
+</div>
+</div>
+<figcaption>Example screens. Farhan K. is a made-up patient.</figcaption>
+</figure>
+</section>
+
+<section class="cc-band" id="safety">
+<div class="container">
+<div class="cc-heading"><span class="eyebrow">SAFETY</span><h2>Mindy acts. Doctors handle what is critical.</h2><p>The hospital sets the limits, and Mindy stays inside them.</p></div>
+<div class="safety-grid">
+<article class="safety-card"><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>What Mindy does</h3><ul class="cc-list"><li>Books lab tests, scans and visits</li><li>Reads results and tells the patient what they mean</li><li>Answers medical questions from the patient’s own record</li><li>Follows up until it is done</li></ul></article>
+<article class="safety-card"><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span><h3>When a doctor steps in</h3><ul class="cc-list"><li>A result is critical</li><li>The patient may be seriously ill</li><li>The question is about changing a medicine</li><li>Mindy is not sure</li></ul></article>
+<article class="safety-card"><span class="feature-icon cc-no-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>What Mindy never does</h3><ul class="cc-list cc-list-no"><li>Diagnose an illness</li><li>Start, stop or change a medicine</li><li>Write to a patient who has not agreed</li><li>Keep writing after the patient says STOP</li></ul></article>
+</div>
+<p class="page-note">We set Mindy up with each hospital. What it can do there depends on the systems we connect and the limits the hospital sets. All screens on this page are drawings with made-up patients.</p>
+</div>
+</section>
+
+<section class="container page-cta"><div><span class="eyebrow">LET’S CONNECT</span><h2>See what Mindy could do for your patients.</h2></div><a class="button" href="contact.html">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></section>
+</main><footer class="site-footer">
+<div class="container">
+<div class="footer-top">
+<div class="footer-brand"><a class="brand" href="index.html" aria-label="Santhica home"><img src="assets/img/santhica-mark.png" width="38" height="38" alt=""><span>santhica<span class="brand-dot">.</span></span></a>
+<p>Care that connects.</p><span>Built for the patient’s whole journey.</span><div class="footer-downloads"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.santhica.app" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-android"/></svg><span><small>GET IT ON</small><strong>Google Play</strong></span><span class="sr-only"> (opens in a new tab)</span></a><a class="store-badge" href="https://apps.apple.com/us/app/santhica/id6760320017" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-apple"/></svg><span><small>Download on the</small><strong>App Store</strong></span><span class="sr-only"> (opens in a new tab)</span></a></div>
+</div>
+<div class="footer-column"><h3>Platform</h3><a href="platform.html">Healthcare AI OS overview</a><a href="voice-scribe.html">Santhica Voice Scribe</a><a href="agents.html">Santhica Agents</a><a href="care-closure.html">Care Closure</a><a href="clinical-workflows.html">Clinical workflows</a><a href="strategy.html">Strategy</a></div>
+<div class="footer-column"><h3>Company</h3><a href="about.html">About us</a><a href="careers.html">Careers</a><a href="blogs.html">Blogs</a><a href="contact.html">Contact</a></div>
+<div class="footer-column">
+<h3>Get in touch</h3><a href="mailto:support@santhica.com">support@santhica.com</a><a href="https://www.linkedin.com/company/santhica/" target="_blank" rel="noopener noreferrer">LinkedIn ↗<span class="sr-only"> (opens in a new tab)</span></a><span class="footer-tag"><span class="status-dot"></span> Care without boundaries</span>
+</div></div>
+<div class="footer-bottom"><span>© <span id="year">2026</span> Santhica, Inc. All rights reserved.</span>
+<div><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a>
+</div><a href="media-credits.html">Illustrative stock footage · Credits &amp; licence</a>
+</div></div>
+</footer></body></html>
